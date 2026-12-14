@@ -1,0 +1,485 @@
+iso3,country,subregion,year,vaccine,coverage
+AFG,Afghanistan,Other EMR Countries,2015,DTP3,64
+AFG,Afghanistan,Other EMR Countries,2016,DTP3,66
+AFG,Afghanistan,Other EMR Countries,2017,DTP3,64
+AFG,Afghanistan,Other EMR Countries,2018,DTP3,68
+AFG,Afghanistan,Other EMR Countries,2019,DTP3,65
+AFG,Afghanistan,Other EMR Countries,2020,DTP3,61
+AFG,Afghanistan,Other EMR Countries,2021,DTP3,55
+AFG,Afghanistan,Other EMR Countries,2022,DTP3,60
+AFG,Afghanistan,Other EMR Countries,2023,DTP3,62
+AFG,Afghanistan,Other EMR Countries,2024,DTP3,63
+AFG,Afghanistan,Other EMR Countries,2025,DTP3,61
+AFG,Afghanistan,Other EMR Countries,2015,Measles (MCV1),62
+AFG,Afghanistan,Other EMR Countries,2016,Measles (MCV1),64
+AFG,Afghanistan,Other EMR Countries,2017,Measles (MCV1),64
+AFG,Afghanistan,Other EMR Countries,2018,Measles (MCV1),66
+AFG,Afghanistan,Other EMR Countries,2019,Measles (MCV1),57
+AFG,Afghanistan,Other EMR Countries,2020,Measles (MCV1),57
+AFG,Afghanistan,Other EMR Countries,2021,Measles (MCV1),51
+AFG,Afghanistan,Other EMR Countries,2022,Measles (MCV1),58
+AFG,Afghanistan,Other EMR Countries,2023,Measles (MCV1),57
+AFG,Afghanistan,Other EMR Countries,2024,Measles (MCV1),59
+AFG,Afghanistan,Other EMR Countries,2025,Measles (MCV1),56
+BHR,Bahrain,GCC States,2015,DTP3,98
+BHR,Bahrain,GCC States,2016,DTP3,99
+BHR,Bahrain,GCC States,2017,DTP3,97
+BHR,Bahrain,GCC States,2018,DTP3,99
+BHR,Bahrain,GCC States,2019,DTP3,99
+BHR,Bahrain,GCC States,2020,DTP3,98
+BHR,Bahrain,GCC States,2021,DTP3,98
+BHR,Bahrain,GCC States,2022,DTP3,97
+BHR,Bahrain,GCC States,2023,DTP3,99
+BHR,Bahrain,GCC States,2024,DTP3,97
+BHR,Bahrain,GCC States,2025,DTP3,98
+BHR,Bahrain,GCC States,2015,Measles (MCV1),99
+BHR,Bahrain,GCC States,2016,Measles (MCV1),99
+BHR,Bahrain,GCC States,2017,Measles (MCV1),99
+BHR,Bahrain,GCC States,2018,Measles (MCV1),99
+BHR,Bahrain,GCC States,2019,Measles (MCV1),99
+BHR,Bahrain,GCC States,2020,Measles (MCV1),99
+BHR,Bahrain,GCC States,2021,Measles (MCV1),99
+BHR,Bahrain,GCC States,2022,Measles (MCV1),99
+BHR,Bahrain,GCC States,2023,Measles (MCV1),99
+BHR,Bahrain,GCC States,2024,Measles (MCV1),99
+BHR,Bahrain,GCC States,2025,Measles (MCV1),99
+DJI,Djibouti,Other EMR Countries,2015,DTP3,84
+DJI,Djibouti,Other EMR Countries,2016,DTP3,68
+DJI,Djibouti,Other EMR Countries,2017,DTP3,76
+DJI,Djibouti,Other EMR Countries,2018,DTP3,84
+DJI,Djibouti,Other EMR Countries,2019,DTP3,85
+DJI,Djibouti,Other EMR Countries,2020,DTP3,70
+DJI,Djibouti,Other EMR Countries,2021,DTP3,59
+DJI,Djibouti,Other EMR Countries,2022,DTP3,59
+DJI,Djibouti,Other EMR Countries,2023,DTP3,72
+DJI,Djibouti,Other EMR Countries,2024,DTP3,77
+DJI,Djibouti,Other EMR Countries,2025,DTP3,83
+DJI,Djibouti,Other EMR Countries,2015,Measles (MCV1),74
+DJI,Djibouti,Other EMR Countries,2016,Measles (MCV1),75
+DJI,Djibouti,Other EMR Countries,2017,Measles (MCV1),81
+DJI,Djibouti,Other EMR Countries,2018,Measles (MCV1),86
+DJI,Djibouti,Other EMR Countries,2019,Measles (MCV1),83
+DJI,Djibouti,Other EMR Countries,2020,Measles (MCV1),62
+DJI,Djibouti,Other EMR Countries,2021,Measles (MCV1),50
+DJI,Djibouti,Other EMR Countries,2022,Measles (MCV1),50
+DJI,Djibouti,Other EMR Countries,2023,Measles (MCV1),76
+DJI,Djibouti,Other EMR Countries,2024,Measles (MCV1),75
+DJI,Djibouti,Other EMR Countries,2025,Measles (MCV1),75
+EGY,Egypt,Other EMR Countries,2015,DTP3,93
+EGY,Egypt,Other EMR Countries,2016,DTP3,95
+EGY,Egypt,Other EMR Countries,2017,DTP3,94
+EGY,Egypt,Other EMR Countries,2018,DTP3,95
+EGY,Egypt,Other EMR Countries,2019,DTP3,95
+EGY,Egypt,Other EMR Countries,2020,DTP3,94
+EGY,Egypt,Other EMR Countries,2021,DTP3,96
+EGY,Egypt,Other EMR Countries,2022,DTP3,97
+EGY,Egypt,Other EMR Countries,2023,DTP3,96
+EGY,Egypt,Other EMR Countries,2024,DTP3,97
+EGY,Egypt,Other EMR Countries,2025,DTP3,98
+EGY,Egypt,Other EMR Countries,2015,Measles (MCV1),92
+EGY,Egypt,Other EMR Countries,2016,Measles (MCV1),95
+EGY,Egypt,Other EMR Countries,2017,Measles (MCV1),94
+EGY,Egypt,Other EMR Countries,2018,Measles (MCV1),94
+EGY,Egypt,Other EMR Countries,2019,Measles (MCV1),95
+EGY,Egypt,Other EMR Countries,2020,Measles (MCV1),94
+EGY,Egypt,Other EMR Countries,2021,Measles (MCV1),96
+EGY,Egypt,Other EMR Countries,2022,Measles (MCV1),96
+EGY,Egypt,Other EMR Countries,2023,Measles (MCV1),96
+EGY,Egypt,Other EMR Countries,2024,Measles (MCV1),97
+EGY,Egypt,Other EMR Countries,2025,Measles (MCV1),97
+IRN,Iran (Islamic Republic of),Other EMR Countries,2015,DTP3,98
+IRN,Iran (Islamic Republic of),Other EMR Countries,2016,DTP3,99
+IRN,Iran (Islamic Republic of),Other EMR Countries,2017,DTP3,99
+IRN,Iran (Islamic Republic of),Other EMR Countries,2018,DTP3,99
+IRN,Iran (Islamic Republic of),Other EMR Countries,2019,DTP3,99
+IRN,Iran (Islamic Republic of),Other EMR Countries,2020,DTP3,99
+IRN,Iran (Islamic Republic of),Other EMR Countries,2021,DTP3,98
+IRN,Iran (Islamic Republic of),Other EMR Countries,2022,DTP3,99
+IRN,Iran (Islamic Republic of),Other EMR Countries,2023,DTP3,99
+IRN,Iran (Islamic Republic of),Other EMR Countries,2024,DTP3,98
+IRN,Iran (Islamic Republic of),Other EMR Countries,2025,DTP3,98
+IRN,Iran (Islamic Republic of),Other EMR Countries,2015,Measles (MCV1),99
+IRN,Iran (Islamic Republic of),Other EMR Countries,2016,Measles (MCV1),99
+IRN,Iran (Islamic Republic of),Other EMR Countries,2017,Measles (MCV1),99
+IRN,Iran (Islamic Republic of),Other EMR Countries,2018,Measles (MCV1),99
+IRN,Iran (Islamic Republic of),Other EMR Countries,2019,Measles (MCV1),99
+IRN,Iran (Islamic Republic of),Other EMR Countries,2020,Measles (MCV1),99
+IRN,Iran (Islamic Republic of),Other EMR Countries,2021,Measles (MCV1),99
+IRN,Iran (Islamic Republic of),Other EMR Countries,2022,Measles (MCV1),99
+IRN,Iran (Islamic Republic of),Other EMR Countries,2023,Measles (MCV1),99
+IRN,Iran (Islamic Republic of),Other EMR Countries,2024,Measles (MCV1),99
+IRN,Iran (Islamic Republic of),Other EMR Countries,2025,Measles (MCV1),99
+IRQ,Iraq,Other EMR Countries,2015,DTP3,68
+IRQ,Iraq,Other EMR Countries,2016,DTP3,71
+IRQ,Iraq,Other EMR Countries,2017,DTP3,81
+IRQ,Iraq,Other EMR Countries,2018,DTP3,86
+IRQ,Iraq,Other EMR Countries,2019,DTP3,84
+IRQ,Iraq,Other EMR Countries,2020,DTP3,74
+IRQ,Iraq,Other EMR Countries,2021,DTP3,78
+IRQ,Iraq,Other EMR Countries,2022,DTP3,93
+IRQ,Iraq,Other EMR Countries,2023,DTP3,91
+IRQ,Iraq,Other EMR Countries,2024,DTP3,90
+IRQ,Iraq,Other EMR Countries,2025,DTP3,84
+IRQ,Iraq,Other EMR Countries,2015,Measles (MCV1),71
+IRQ,Iraq,Other EMR Countries,2016,Measles (MCV1),79
+IRQ,Iraq,Other EMR Countries,2017,Measles (MCV1),82
+IRQ,Iraq,Other EMR Countries,2018,Measles (MCV1),88
+IRQ,Iraq,Other EMR Countries,2019,Measles (MCV1),86
+IRQ,Iraq,Other EMR Countries,2020,Measles (MCV1),93
+IRQ,Iraq,Other EMR Countries,2021,Measles (MCV1),84
+IRQ,Iraq,Other EMR Countries,2022,Measles (MCV1),97
+IRQ,Iraq,Other EMR Countries,2023,Measles (MCV1),96
+IRQ,Iraq,Other EMR Countries,2024,Measles (MCV1),96
+IRQ,Iraq,Other EMR Countries,2025,Measles (MCV1),95
+JOR,Jordan,Other EMR Countries,2015,DTP3,99
+JOR,Jordan,Other EMR Countries,2016,DTP3,98
+JOR,Jordan,Other EMR Countries,2017,DTP3,99
+JOR,Jordan,Other EMR Countries,2018,DTP3,96
+JOR,Jordan,Other EMR Countries,2019,DTP3,89
+JOR,Jordan,Other EMR Countries,2020,DTP3,77
+JOR,Jordan,Other EMR Countries,2021,DTP3,85
+JOR,Jordan,Other EMR Countries,2022,DTP3,92
+JOR,Jordan,Other EMR Countries,2023,DTP3,96
+JOR,Jordan,Other EMR Countries,2024,DTP3,96
+JOR,Jordan,Other EMR Countries,2025,DTP3,95
+JOR,Jordan,Other EMR Countries,2015,Measles (MCV1),94
+JOR,Jordan,Other EMR Countries,2016,Measles (MCV1),96
+JOR,Jordan,Other EMR Countries,2017,Measles (MCV1),93
+JOR,Jordan,Other EMR Countries,2018,Measles (MCV1),92
+JOR,Jordan,Other EMR Countries,2019,Measles (MCV1),87
+JOR,Jordan,Other EMR Countries,2020,Measles (MCV1),76
+JOR,Jordan,Other EMR Countries,2021,Measles (MCV1),81
+JOR,Jordan,Other EMR Countries,2022,Measles (MCV1),86
+JOR,Jordan,Other EMR Countries,2023,Measles (MCV1),95
+JOR,Jordan,Other EMR Countries,2024,Measles (MCV1),99
+JOR,Jordan,Other EMR Countries,2025,Measles (MCV1),94
+KWT,Kuwait,GCC States,2015,DTP3,99
+KWT,Kuwait,GCC States,2016,DTP3,99
+KWT,Kuwait,GCC States,2017,DTP3,99
+KWT,Kuwait,GCC States,2018,DTP3,91
+KWT,Kuwait,GCC States,2019,DTP3,92
+KWT,Kuwait,GCC States,2020,DTP3,93
+KWT,Kuwait,GCC States,2021,DTP3,94
+KWT,Kuwait,GCC States,2022,DTP3,96
+KWT,Kuwait,GCC States,2023,DTP3,99
+KWT,Kuwait,GCC States,2024,DTP3,98
+KWT,Kuwait,GCC States,2025,DTP3,95
+KWT,Kuwait,GCC States,2015,Measles (MCV1),93
+KWT,Kuwait,GCC States,2016,Measles (MCV1),99
+KWT,Kuwait,GCC States,2017,Measles (MCV1),99
+KWT,Kuwait,GCC States,2018,Measles (MCV1),98
+KWT,Kuwait,GCC States,2019,Measles (MCV1),97
+KWT,Kuwait,GCC States,2020,Measles (MCV1),95
+KWT,Kuwait,GCC States,2021,Measles (MCV1),94
+KWT,Kuwait,GCC States,2022,Measles (MCV1),99
+KWT,Kuwait,GCC States,2023,Measles (MCV1),99
+KWT,Kuwait,GCC States,2024,Measles (MCV1),98
+KWT,Kuwait,GCC States,2025,Measles (MCV1),99
+LBN,Lebanon,Other EMR Countries,2015,DTP3,83
+LBN,Lebanon,Other EMR Countries,2016,DTP3,83
+LBN,Lebanon,Other EMR Countries,2017,DTP3,83
+LBN,Lebanon,Other EMR Countries,2018,DTP3,83
+LBN,Lebanon,Other EMR Countries,2019,DTP3,83
+LBN,Lebanon,Other EMR Countries,2020,DTP3,71
+LBN,Lebanon,Other EMR Countries,2021,DTP3,67
+LBN,Lebanon,Other EMR Countries,2022,DTP3,67
+LBN,Lebanon,Other EMR Countries,2023,DTP3,53
+LBN,Lebanon,Other EMR Countries,2024,DTP3,49
+LBN,Lebanon,Other EMR Countries,2025,DTP3,52
+LBN,Lebanon,Other EMR Countries,2015,Measles (MCV1),82
+LBN,Lebanon,Other EMR Countries,2016,Measles (MCV1),82
+LBN,Lebanon,Other EMR Countries,2017,Measles (MCV1),82
+LBN,Lebanon,Other EMR Countries,2018,Measles (MCV1),82
+LBN,Lebanon,Other EMR Countries,2019,Measles (MCV1),82
+LBN,Lebanon,Other EMR Countries,2020,Measles (MCV1),74
+LBN,Lebanon,Other EMR Countries,2021,Measles (MCV1),67
+LBN,Lebanon,Other EMR Countries,2022,Measles (MCV1),67
+LBN,Lebanon,Other EMR Countries,2023,Measles (MCV1),67
+LBN,Lebanon,Other EMR Countries,2024,Measles (MCV1),67
+LBN,Lebanon,Other EMR Countries,2025,Measles (MCV1),67
+LBY,Libya,Other EMR Countries,2015,DTP3,97
+LBY,Libya,Other EMR Countries,2016,DTP3,97
+LBY,Libya,Other EMR Countries,2017,DTP3,97
+LBY,Libya,Other EMR Countries,2018,DTP3,73
+LBY,Libya,Other EMR Countries,2019,DTP3,73
+LBY,Libya,Other EMR Countries,2020,DTP3,73
+LBY,Libya,Other EMR Countries,2021,DTP3,73
+LBY,Libya,Other EMR Countries,2022,DTP3,73
+LBY,Libya,Other EMR Countries,2023,DTP3,73
+LBY,Libya,Other EMR Countries,2024,DTP3,86
+LBY,Libya,Other EMR Countries,2025,DTP3,90
+LBY,Libya,Other EMR Countries,2015,Measles (MCV1),98
+LBY,Libya,Other EMR Countries,2016,Measles (MCV1),97
+LBY,Libya,Other EMR Countries,2017,Measles (MCV1),95
+LBY,Libya,Other EMR Countries,2018,Measles (MCV1),73
+LBY,Libya,Other EMR Countries,2019,Measles (MCV1),73
+LBY,Libya,Other EMR Countries,2020,Measles (MCV1),73
+LBY,Libya,Other EMR Countries,2021,Measles (MCV1),73
+LBY,Libya,Other EMR Countries,2022,Measles (MCV1),73
+LBY,Libya,Other EMR Countries,2023,Measles (MCV1),73
+LBY,Libya,Other EMR Countries,2024,Measles (MCV1),89
+LBY,Libya,Other EMR Countries,2025,Measles (MCV1),93
+MAR,Morocco,Other EMR Countries,2015,DTP3,99
+MAR,Morocco,Other EMR Countries,2016,DTP3,99
+MAR,Morocco,Other EMR Countries,2017,DTP3,99
+MAR,Morocco,Other EMR Countries,2018,DTP3,99
+MAR,Morocco,Other EMR Countries,2019,DTP3,99
+MAR,Morocco,Other EMR Countries,2020,DTP3,99
+MAR,Morocco,Other EMR Countries,2021,DTP3,99
+MAR,Morocco,Other EMR Countries,2022,DTP3,98
+MAR,Morocco,Other EMR Countries,2023,DTP3,97
+MAR,Morocco,Other EMR Countries,2024,DTP3,96
+MAR,Morocco,Other EMR Countries,2025,DTP3,96
+MAR,Morocco,Other EMR Countries,2015,Measles (MCV1),99
+MAR,Morocco,Other EMR Countries,2016,Measles (MCV1),99
+MAR,Morocco,Other EMR Countries,2017,Measles (MCV1),99
+MAR,Morocco,Other EMR Countries,2018,Measles (MCV1),99
+MAR,Morocco,Other EMR Countries,2019,Measles (MCV1),99
+MAR,Morocco,Other EMR Countries,2020,Measles (MCV1),99
+MAR,Morocco,Other EMR Countries,2021,Measles (MCV1),99
+MAR,Morocco,Other EMR Countries,2022,Measles (MCV1),99
+MAR,Morocco,Other EMR Countries,2023,Measles (MCV1),99
+MAR,Morocco,Other EMR Countries,2024,Measles (MCV1),98
+MAR,Morocco,Other EMR Countries,2025,Measles (MCV1),98
+OMN,Oman,GCC States,2015,DTP3,99
+OMN,Oman,GCC States,2016,DTP3,99
+OMN,Oman,GCC States,2017,DTP3,99
+OMN,Oman,GCC States,2018,DTP3,99
+OMN,Oman,GCC States,2019,DTP3,99
+OMN,Oman,GCC States,2020,DTP3,99
+OMN,Oman,GCC States,2021,DTP3,99
+OMN,Oman,GCC States,2022,DTP3,99
+OMN,Oman,GCC States,2023,DTP3,99
+OMN,Oman,GCC States,2024,DTP3,99
+OMN,Oman,GCC States,2025,DTP3,99
+OMN,Oman,GCC States,2015,Measles (MCV1),99
+OMN,Oman,GCC States,2016,Measles (MCV1),99
+OMN,Oman,GCC States,2017,Measles (MCV1),99
+OMN,Oman,GCC States,2018,Measles (MCV1),99
+OMN,Oman,GCC States,2019,Measles (MCV1),99
+OMN,Oman,GCC States,2020,Measles (MCV1),99
+OMN,Oman,GCC States,2021,Measles (MCV1),99
+OMN,Oman,GCC States,2022,Measles (MCV1),97
+OMN,Oman,GCC States,2023,Measles (MCV1),99
+OMN,Oman,GCC States,2024,Measles (MCV1),99
+OMN,Oman,GCC States,2025,Measles (MCV1),99
+PAK,Pakistan,Other EMR Countries,2015,DTP3,72
+PAK,Pakistan,Other EMR Countries,2016,DTP3,75
+PAK,Pakistan,Other EMR Countries,2017,DTP3,75
+PAK,Pakistan,Other EMR Countries,2018,DTP3,80
+PAK,Pakistan,Other EMR Countries,2019,DTP3,84
+PAK,Pakistan,Other EMR Countries,2020,DTP3,80
+PAK,Pakistan,Other EMR Countries,2021,DTP3,83
+PAK,Pakistan,Other EMR Countries,2022,DTP3,85
+PAK,Pakistan,Other EMR Countries,2023,DTP3,86
+PAK,Pakistan,Other EMR Countries,2024,DTP3,87
+PAK,Pakistan,Other EMR Countries,2025,DTP3,86
+PAK,Pakistan,Other EMR Countries,2015,Measles (MCV1),75
+PAK,Pakistan,Other EMR Countries,2016,Measles (MCV1),75
+PAK,Pakistan,Other EMR Countries,2017,Measles (MCV1),76
+PAK,Pakistan,Other EMR Countries,2018,Measles (MCV1),79
+PAK,Pakistan,Other EMR Countries,2019,Measles (MCV1),81
+PAK,Pakistan,Other EMR Countries,2020,Measles (MCV1),83
+PAK,Pakistan,Other EMR Countries,2021,Measles (MCV1),81
+PAK,Pakistan,Other EMR Countries,2022,Measles (MCV1),82
+PAK,Pakistan,Other EMR Countries,2023,Measles (MCV1),84
+PAK,Pakistan,Other EMR Countries,2024,Measles (MCV1),86
+PAK,Pakistan,Other EMR Countries,2025,Measles (MCV1),84
+QAT,Qatar,GCC States,2015,DTP3,99
+QAT,Qatar,GCC States,2016,DTP3,98
+QAT,Qatar,GCC States,2017,DTP3,97
+QAT,Qatar,GCC States,2018,DTP3,98
+QAT,Qatar,GCC States,2019,DTP3,98
+QAT,Qatar,GCC States,2020,DTP3,89
+QAT,Qatar,GCC States,2021,DTP3,98
+QAT,Qatar,GCC States,2022,DTP3,98
+QAT,Qatar,GCC States,2023,DTP3,95
+QAT,Qatar,GCC States,2024,DTP3,96
+QAT,Qatar,GCC States,2025,DTP3,96
+QAT,Qatar,GCC States,2015,Measles (MCV1),99
+QAT,Qatar,GCC States,2016,Measles (MCV1),99
+QAT,Qatar,GCC States,2017,Measles (MCV1),99
+QAT,Qatar,GCC States,2018,Measles (MCV1),99
+QAT,Qatar,GCC States,2019,Measles (MCV1),99
+QAT,Qatar,GCC States,2020,Measles (MCV1),90
+QAT,Qatar,GCC States,2021,Measles (MCV1),99
+QAT,Qatar,GCC States,2022,Measles (MCV1),99
+QAT,Qatar,GCC States,2023,Measles (MCV1),99
+QAT,Qatar,GCC States,2024,Measles (MCV1),99
+QAT,Qatar,GCC States,2025,Measles (MCV1),99
+SAU,Saudi Arabia,GCC States,2015,DTP3,98
+SAU,Saudi Arabia,GCC States,2016,DTP3,98
+SAU,Saudi Arabia,GCC States,2017,DTP3,98
+SAU,Saudi Arabia,GCC States,2018,DTP3,96
+SAU,Saudi Arabia,GCC States,2019,DTP3,96
+SAU,Saudi Arabia,GCC States,2020,DTP3,95
+SAU,Saudi Arabia,GCC States,2021,DTP3,97
+SAU,Saudi Arabia,GCC States,2022,DTP3,98
+SAU,Saudi Arabia,GCC States,2023,DTP3,97
+SAU,Saudi Arabia,GCC States,2024,DTP3,97
+SAU,Saudi Arabia,GCC States,2025,DTP3,98
+SAU,Saudi Arabia,GCC States,2015,Measles (MCV1),98
+SAU,Saudi Arabia,GCC States,2016,Measles (MCV1),98
+SAU,Saudi Arabia,GCC States,2017,Measles (MCV1),96
+SAU,Saudi Arabia,GCC States,2018,Measles (MCV1),98
+SAU,Saudi Arabia,GCC States,2019,Measles (MCV1),95
+SAU,Saudi Arabia,GCC States,2020,Measles (MCV1),96
+SAU,Saudi Arabia,GCC States,2021,Measles (MCV1),98
+SAU,Saudi Arabia,GCC States,2022,Measles (MCV1),98
+SAU,Saudi Arabia,GCC States,2023,Measles (MCV1),97
+SAU,Saudi Arabia,GCC States,2024,Measles (MCV1),96
+SAU,Saudi Arabia,GCC States,2025,Measles (MCV1),99
+SOM,Somalia,Other EMR Countries,2015,DTP3,48
+SOM,Somalia,Other EMR Countries,2016,DTP3,49
+SOM,Somalia,Other EMR Countries,2017,DTP3,51
+SOM,Somalia,Other EMR Countries,2018,DTP3,53
+SOM,Somalia,Other EMR Countries,2019,DTP3,57
+SOM,Somalia,Other EMR Countries,2020,DTP3,55
+SOM,Somalia,Other EMR Countries,2021,DTP3,62
+SOM,Somalia,Other EMR Countries,2022,DTP3,71
+SOM,Somalia,Other EMR Countries,2023,DTP3,69
+SOM,Somalia,Other EMR Countries,2024,DTP3,70
+SOM,Somalia,Other EMR Countries,2025,DTP3,72
+SOM,Somalia,Other EMR Countries,2015,Measles (MCV1),50
+SOM,Somalia,Other EMR Countries,2016,Measles (MCV1),51
+SOM,Somalia,Other EMR Countries,2017,Measles (MCV1),52
+SOM,Somalia,Other EMR Countries,2018,Measles (MCV1),53
+SOM,Somalia,Other EMR Countries,2019,Measles (MCV1),52
+SOM,Somalia,Other EMR Countries,2020,Measles (MCV1),52
+SOM,Somalia,Other EMR Countries,2021,Measles (MCV1),58
+SOM,Somalia,Other EMR Countries,2022,Measles (MCV1),69
+SOM,Somalia,Other EMR Countries,2023,Measles (MCV1),63
+SOM,Somalia,Other EMR Countries,2024,Measles (MCV1),64
+SOM,Somalia,Other EMR Countries,2025,Measles (MCV1),61
+SDN,Sudan,Other EMR Countries,2015,DTP3,93
+SDN,Sudan,Other EMR Countries,2016,DTP3,93
+SDN,Sudan,Other EMR Countries,2017,DTP3,95
+SDN,Sudan,Other EMR Countries,2018,DTP3,93
+SDN,Sudan,Other EMR Countries,2019,DTP3,93
+SDN,Sudan,Other EMR Countries,2020,DTP3,90
+SDN,Sudan,Other EMR Countries,2021,DTP3,84
+SDN,Sudan,Other EMR Countries,2022,DTP3,84
+SDN,Sudan,Other EMR Countries,2023,DTP3,51
+SDN,Sudan,Other EMR Countries,2024,DTP3,39
+SDN,Sudan,Other EMR Countries,2025,DTP3,71
+SDN,Sudan,Other EMR Countries,2015,Measles (MCV1),87
+SDN,Sudan,Other EMR Countries,2016,Measles (MCV1),87
+SDN,Sudan,Other EMR Countries,2017,Measles (MCV1),90
+SDN,Sudan,Other EMR Countries,2018,Measles (MCV1),88
+SDN,Sudan,Other EMR Countries,2019,Measles (MCV1),90
+SDN,Sudan,Other EMR Countries,2020,Measles (MCV1),86
+SDN,Sudan,Other EMR Countries,2021,Measles (MCV1),81
+SDN,Sudan,Other EMR Countries,2022,Measles (MCV1),80
+SDN,Sudan,Other EMR Countries,2023,Measles (MCV1),51
+SDN,Sudan,Other EMR Countries,2024,Measles (MCV1),46
+SDN,Sudan,Other EMR Countries,2025,Measles (MCV1),68
+SYR,Syrian Arab Republic,Other EMR Countries,2015,DTP3,54
+SYR,Syrian Arab Republic,Other EMR Countries,2016,DTP3,55
+SYR,Syrian Arab Republic,Other EMR Countries,2017,DTP3,61
+SYR,Syrian Arab Republic,Other EMR Countries,2018,DTP3,60
+SYR,Syrian Arab Republic,Other EMR Countries,2019,DTP3,67
+SYR,Syrian Arab Republic,Other EMR Countries,2020,DTP3,62
+SYR,Syrian Arab Republic,Other EMR Countries,2021,DTP3,61
+SYR,Syrian Arab Republic,Other EMR Countries,2022,DTP3,59
+SYR,Syrian Arab Republic,Other EMR Countries,2023,DTP3,66
+SYR,Syrian Arab Republic,Other EMR Countries,2024,DTP3,73
+SYR,Syrian Arab Republic,Other EMR Countries,2025,DTP3,60
+SYR,Syrian Arab Republic,Other EMR Countries,2015,Measles (MCV1),64
+SYR,Syrian Arab Republic,Other EMR Countries,2016,Measles (MCV1),73
+SYR,Syrian Arab Republic,Other EMR Countries,2017,Measles (MCV1),78
+SYR,Syrian Arab Republic,Other EMR Countries,2018,Measles (MCV1),74
+SYR,Syrian Arab Republic,Other EMR Countries,2019,Measles (MCV1),76
+SYR,Syrian Arab Republic,Other EMR Countries,2020,Measles (MCV1),70
+SYR,Syrian Arab Republic,Other EMR Countries,2021,Measles (MCV1),70
+SYR,Syrian Arab Republic,Other EMR Countries,2022,Measles (MCV1),52
+SYR,Syrian Arab Republic,Other EMR Countries,2023,Measles (MCV1),74
+SYR,Syrian Arab Republic,Other EMR Countries,2024,Measles (MCV1),81
+SYR,Syrian Arab Republic,Other EMR Countries,2025,Measles (MCV1),69
+TUN,Tunisia,Other EMR Countries,2015,DTP3,98
+TUN,Tunisia,Other EMR Countries,2016,DTP3,98
+TUN,Tunisia,Other EMR Countries,2017,DTP3,98
+TUN,Tunisia,Other EMR Countries,2018,DTP3,97
+TUN,Tunisia,Other EMR Countries,2019,DTP3,98
+TUN,Tunisia,Other EMR Countries,2020,DTP3,97
+TUN,Tunisia,Other EMR Countries,2021,DTP3,97
+TUN,Tunisia,Other EMR Countries,2022,DTP3,97
+TUN,Tunisia,Other EMR Countries,2023,DTP3,97
+TUN,Tunisia,Other EMR Countries,2024,DTP3,97
+TUN,Tunisia,Other EMR Countries,2025,DTP3,97
+TUN,Tunisia,Other EMR Countries,2015,Measles (MCV1),98
+TUN,Tunisia,Other EMR Countries,2016,Measles (MCV1),96
+TUN,Tunisia,Other EMR Countries,2017,Measles (MCV1),98
+TUN,Tunisia,Other EMR Countries,2018,Measles (MCV1),96
+TUN,Tunisia,Other EMR Countries,2019,Measles (MCV1),98
+TUN,Tunisia,Other EMR Countries,2020,Measles (MCV1),98
+TUN,Tunisia,Other EMR Countries,2021,Measles (MCV1),95
+TUN,Tunisia,Other EMR Countries,2022,Measles (MCV1),95
+TUN,Tunisia,Other EMR Countries,2023,Measles (MCV1),96
+TUN,Tunisia,Other EMR Countries,2024,Measles (MCV1),96
+TUN,Tunisia,Other EMR Countries,2025,Measles (MCV1),96
+ARE,United Arab Emirates,GCC States,2015,DTP3,99
+ARE,United Arab Emirates,GCC States,2016,DTP3,99
+ARE,United Arab Emirates,GCC States,2017,DTP3,97
+ARE,United Arab Emirates,GCC States,2018,DTP3,99
+ARE,United Arab Emirates,GCC States,2019,DTP3,99
+ARE,United Arab Emirates,GCC States,2020,DTP3,90
+ARE,United Arab Emirates,GCC States,2021,DTP3,96
+ARE,United Arab Emirates,GCC States,2022,DTP3,96
+ARE,United Arab Emirates,GCC States,2023,DTP3,96
+ARE,United Arab Emirates,GCC States,2024,DTP3,98
+ARE,United Arab Emirates,GCC States,2025,DTP3,98
+ARE,United Arab Emirates,GCC States,2015,Measles (MCV1),99
+ARE,United Arab Emirates,GCC States,2016,Measles (MCV1),99
+ARE,United Arab Emirates,GCC States,2017,Measles (MCV1),99
+ARE,United Arab Emirates,GCC States,2018,Measles (MCV1),99
+ARE,United Arab Emirates,GCC States,2019,Measles (MCV1),99
+ARE,United Arab Emirates,GCC States,2020,Measles (MCV1),99
+ARE,United Arab Emirates,GCC States,2021,Measles (MCV1),99
+ARE,United Arab Emirates,GCC States,2022,Measles (MCV1),98
+ARE,United Arab Emirates,GCC States,2023,Measles (MCV1),98
+ARE,United Arab Emirates,GCC States,2024,Measles (MCV1),98
+ARE,United Arab Emirates,GCC States,2025,Measles (MCV1),98
+YEM,Yemen,Other EMR Countries,2015,DTP3,63
+YEM,Yemen,Other EMR Countries,2016,DTP3,63
+YEM,Yemen,Other EMR Countries,2017,DTP3,59
+YEM,Yemen,Other EMR Countries,2018,DTP3,54
+YEM,Yemen,Other EMR Countries,2019,DTP3,60
+YEM,Yemen,Other EMR Countries,2020,DTP3,57
+YEM,Yemen,Other EMR Countries,2021,DTP3,56
+YEM,Yemen,Other EMR Countries,2022,DTP3,58
+YEM,Yemen,Other EMR Countries,2023,DTP3,46
+YEM,Yemen,Other EMR Countries,2024,DTP3,42
+YEM,Yemen,Other EMR Countries,2025,DTP3,39
+YEM,Yemen,Other EMR Countries,2015,Measles (MCV1),61
+YEM,Yemen,Other EMR Countries,2016,Measles (MCV1),62
+YEM,Yemen,Other EMR Countries,2017,Measles (MCV1),56
+YEM,Yemen,Other EMR Countries,2018,Measles (MCV1),53
+YEM,Yemen,Other EMR Countries,2019,Measles (MCV1),54
+YEM,Yemen,Other EMR Countries,2020,Measles (MCV1),53
+YEM,Yemen,Other EMR Countries,2021,Measles (MCV1),51
+YEM,Yemen,Other EMR Countries,2022,Measles (MCV1),53
+YEM,Yemen,Other EMR Countries,2023,Measles (MCV1),45
+YEM,Yemen,Other EMR Countries,2024,Measles (MCV1),41
+YEM,Yemen,Other EMR Countries,2025,Measles (MCV1),41
+PSE,"occupied Palestinian territory, including east Jerusalem",Other EMR Countries,2015,DTP3,99
+PSE,"occupied Palestinian territory, including east Jerusalem",Other EMR Countries,2016,DTP3,99
+PSE,"occupied Palestinian territory, including east Jerusalem",Other EMR Countries,2017,DTP3,99
+PSE,"occupied Palestinian territory, including east Jerusalem",Other EMR Countries,2018,DTP3,99
+PSE,"occupied Palestinian territory, including east Jerusalem",Other EMR Countries,2019,DTP3,99
+PSE,"occupied Palestinian territory, including east Jerusalem",Other EMR Countries,2020,DTP3,98
+PSE,"occupied Palestinian territory, including east Jerusalem",Other EMR Countries,2021,DTP3,95
+PSE,"occupied Palestinian territory, including east Jerusalem",Other EMR Countries,2022,DTP3,98
+PSE,"occupied Palestinian territory, including east Jerusalem",Other EMR Countries,2023,DTP3,88
+PSE,"occupied Palestinian territory, including east Jerusalem",Other EMR Countries,2024,DTP3,99
+PSE,"occupied Palestinian territory, including east Jerusalem",Other EMR Countries,2025,DTP3,99
+PSE,"occupied Palestinian territory, including east Jerusalem",Other EMR Countries,2015,Measles (MCV1),99
+PSE,"occupied Palestinian territory, including east Jerusalem",Other EMR Countries,2016,Measles (MCV1),99
+PSE,"occupied Palestinian territory, including east Jerusalem",Other EMR Countries,2017,Measles (MCV1),99
+PSE,"occupied Palestinian territory, including east Jerusalem",Other EMR Countries,2018,Measles (MCV1),99
+PSE,"occupied Palestinian territory, including east Jerusalem",Other EMR Countries,2019,Measles (MCV1),99
+PSE,"occupied Palestinian territory, including east Jerusalem",Other EMR Countries,2020,Measles (MCV1),99
+PSE,"occupied Palestinian territory, including east Jerusalem",Other EMR Countries,2021,Measles (MCV1),98
+PSE,"occupied Palestinian territory, including east Jerusalem",Other EMR Countries,2022,Measles (MCV1),97
+PSE,"occupied Palestinian territory, including east Jerusalem",Other EMR Countries,2023,Measles (MCV1),89
+PSE,"occupied Palestinian territory, including east Jerusalem",Other EMR Countries,2024,Measles (MCV1),99
+PSE,"occupied Palestinian territory, including east Jerusalem",Other EMR Countries,2025,Measles (MCV1),98
